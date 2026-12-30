@@ -1,5 +1,5 @@
 // Naikkan angka ini setiap kali berkas aplikasi berubah.
-const V = 'dashboard-harian-v1';
+const V = 'dashboard-harian-v2';
 const FILES = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
   'fonts/figtree-latin-wght-normal.woff2', 'fonts/gabarito-latin-wght-normal.woff2'];
 
