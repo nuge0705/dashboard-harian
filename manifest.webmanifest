@@ -1,0 +1,40 @@
+{
+  "id": "./",
+  "name": "Dashboard harian saya",
+  "short_name": "Dashboard",
+  "description": "Jadwal, tugas, target, kebiasaan, dan evaluasi harian.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f40e6",
+  "theme_color": "#1f40e6",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tugas",
+      "url": "./#tugas"
+    },
+    {
+      "name": "Evaluasi",
+      "url": "./#evaluasi"
+    }
+  ]
+}
